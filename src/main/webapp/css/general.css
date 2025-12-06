@@ -1,0 +1,62 @@
+/* откуда вдохновлялся и тырил идеи :]
+https://colorhunt.co/palette/f6f1e9ffd93dff9a004f200d
+https://pl.pinterest.com/pin/5629568279595446/
+https://pl.pinterest.com/pin/34691859627866241/
+https://fonts.google.com/specimen/Playfair+Display
+https://www.youtube.com/watch?v=qyomWr_C_jA&t=19s
+https://www.youtube.com/watch?v=dQw4w9WgXcQ
+*/
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('../resources/fonts/PlayfairDisplay-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    background-color: #F6F1E9;
+    color: #4F200D;
+    margin:0;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.75rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+h4 {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
